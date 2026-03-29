@@ -1,0 +1,35 @@
+# ======================
+# ENV FILES (IMPORTANT)
+# ======================
+.env
+frontend/.env
+backend/.env
+
+# ======================
+# FRONTEND (VITE / REACT)
+# ======================
+frontend/node_modules
+frontend/dist
+frontend/.vite
+frontend/.DS_Store
+
+# ======================
+# BACKEND (SPRING BOOT / JAVA)
+# ======================
+backend/target/
+backend/*.log
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.idea/
+backend/*.iml
+
+# ======================
+# GENERAL
+# ======================
+node_modules
+dist
+*.log
+.DS_Store
+.idea
+.vscode
